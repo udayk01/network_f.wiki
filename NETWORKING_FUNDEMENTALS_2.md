@@ -58,6 +58,32 @@ a-
 b-
 ![6-b](https://github.com/udayk01/network_f/assets/52235763/0bb0f129-de6b-4179-975c-ee2e4475323d)
 
+7- WIRESHARK
+1-
+![wireshark](https://github.com/udayk01/network_f/assets/52235763/38122be2-59f5-4821-ad62-cf1a9b932d4f)
+a,b,c-
+![w1a](https://github.com/udayk01/network_f/assets/52235763/13793a91-9655-4546-8c00-f68ad1e4fac7)
+2
+a- *Name of the file : http://192.168.31.67/1.jpg *Type of the file : image/jpeg\r\n
+![W2a](https://github.com/udayk01/network_f/assets/52235763/eadb5aa1-9bea-46db-b0ab-465f868a0787)
+b,c-
+![w2bc](https://github.com/udayk01/network_f/assets/52235763/a9b338f3-c869-4670-82e4-0b9c55f6c028)
+3-
+a-
+Sensitive info- (CONVERSATION) Hi customer support team I would want to be as ... to clear this level. Could you help me with that . okay, Dont share this password with anyone. sure, L for Lazor m for masterbilt b for battlefield o for outthrust Thank you Alright thank you
+passwd:- LIMBO
+![w3a](https://github.com/udayk01/network_f/assets/52235763/39118a54-ce4f-49dd-b740-e36655f6a436)
+b-
+![w3b](https://github.com/udayk01/network_f/assets/52235763/2477ee4d-0906-4130-907d-80e7269dadfb)
+4-
+![w4](https://github.com/udayk01/network_f/assets/52235763/d4a05f7f-0904-4b7a-b9d3-1719dd3aab11)
+a-
+![w4a](https://github.com/udayk01/network_f/assets/52235763/c0ad2fae-560c-4b9d-a2a0-24b191faf5bd)
+
+
+
+
+
 
 
 
