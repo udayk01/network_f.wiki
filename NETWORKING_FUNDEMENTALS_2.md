@@ -79,6 +79,13 @@ b-
 ![w4](https://github.com/udayk01/network_f/assets/52235763/d4a05f7f-0904-4b7a-b9d3-1719dd3aab11)
 a-
 ![w4a](https://github.com/udayk01/network_f/assets/52235763/c0ad2fae-560c-4b9d-a2a0-24b191faf5bd)
+b-
+geolocation
+![geo lo 1](https://github.com/udayk01/network_f/assets/52235763/175ff0b6-51e4-42ec-9dde-9bc07df2d5de)
+![geo lo 2](https://github.com/udayk01/network_f/assets/52235763/43dc9f7c-c6c3-4eca-92c4-46138b4425fb)
+c-
+![wireless](https://github.com/udayk01/network_f/assets/52235763/8905a79e-ac4b-4c2a-bdd9-713de3f1cd66)
+
 
 
 
