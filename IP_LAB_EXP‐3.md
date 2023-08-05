@@ -73,9 +73,18 @@ Packet No.1499 contains GET message for Bill.
   13- Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request? 
 
 Packet no.1613 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
- ![image](https://github.com/udayk01/network_f/assets/52235763/c0b209a2-a117-4a49-8e5e-cd39ad1499b2)
+![image](https://github.com/udayk01/network_f/assets/52235763/6f8084cd-a1cb-4650-b204-3cc8caca2014)
 
-  14- 
+  14- What is the status code and phrase in the response? 
+
+Status Code- 200
+Phrase- OK
+![image](https://github.com/udayk01/network_f/assets/52235763/dab0bce0-7e0a-4966-a738-6b65672cbfa5)
+
+  15- How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
+![image](https://github.com/udayk01/network_f/assets/52235763/a8c59920-0831-4f0b-aa27-84ed9a88d70f)
+
 
 
 
