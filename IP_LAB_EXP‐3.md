@@ -36,6 +36,19 @@ No, as the content displayed in both the line based header and webpage are simil
 ![image](https://github.com/udayk01/network_f/assets/52235763/fa82c169-e77e-4b8c-b669-8ba6f82d83df)
 
 
+# 2
+  8- Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET? 
+
+NO,
+![image](https://github.com/udayk01/network_f/assets/52235763/34bea476-469d-4281-9fcc-747d54de8682)
+
+  9- Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell? 
+
+Yes, the server returned all the contents, since the content is visible in the Line-Based text data. 
+![image](https://github.com/udayk01/network_f/assets/52235763/3181db83-f707-40ef-94e4-e9be8c5c2d2f)
+
+
+
 
 
 
