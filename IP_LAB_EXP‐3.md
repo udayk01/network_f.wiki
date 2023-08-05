@@ -78,7 +78,9 @@ Packet no.1613 contains status code (200) and phrase (ok) associated with the re
   14- What is the status code and phrase in the response? 
 
 Status Code- 200
+
 Phrase- OK
+
 ![image](https://github.com/udayk01/network_f/assets/52235763/dab0bce0-7e0a-4966-a738-6b65672cbfa5)
 
   15- How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
