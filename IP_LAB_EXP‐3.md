@@ -61,6 +61,22 @@ Response Phrase- Not Modified
 The server didn't return any  file's contents since the browser loaded it from cache.
 ![image](https://github.com/udayk01/network_f/assets/52235763/08bbe666-e293-46b8-a107-b81e81a38daa)
 
+# 3
+
+  12- How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights? 
+
+No. of HTTP GET requests- 1
+Packet No.1499 contains GET message for Bill.
+![image](https://github.com/udayk01/network_f/assets/52235763/16bac260-e145-4b9a-b4c6-acaad5856573)
+
+
+  13- Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request? 
+
+Packet no.1613 contains status code (200) and phrase (ok) associated with the response to the HTTP GET request.
+ ![image](https://github.com/udayk01/network_f/assets/52235763/c0b209a2-a117-4a49-8e5e-cd39ad1499b2)
+
+  14- 
+
 
 
 
