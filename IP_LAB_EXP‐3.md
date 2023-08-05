@@ -6,9 +6,8 @@ The browser and the server seems to be running in HTTP 1.1 as per my observation
 
   2- What languages (if any) do your browser indicate that it can accept to the server? 
 
-Languages used:-  en-US,en
-![image](https://github.com/udayk01/network_f/assets/52235763/21700085-78ad-40e6-bfc7-f00bb5defe69)
-
+Languages used:-  en-US
+![image](https://github.com/udayk01/network_f/assets/52235763/546adbc9-ad98-4a94-be8a-ff2641889778)
 
   3- What is the IP address of your computer? Of the gaia.cs.umass.edu server? 
 
@@ -18,18 +17,18 @@ Destination IP (gaia.cs.umass.edu)- 128.119.245.12
 
   4- What is the status code returned from the server to your browser? 
 
-Status Code- 404
-![image](https://github.com/udayk01/network_f/assets/52235763/9f75f2d1-d269-4b77-8873-71133ee00add)
+Status Code- 200
+![image](https://github.com/udayk01/network_f/assets/52235763/8d4cb713-1b3f-441d-8478-cab9d2963747)
 
   5- When was the HTML file that you are retrieving last modified at the server?
 
-Last Modified- Sat, 05 Aug 2023 15:39:13 GMT
-![image](https://github.com/udayk01/network_f/assets/52235763/02b6ccdb-3ffa-4a10-b308-5098d18f702f)
+Last Modified- Sat, 05 Aug 2023 05:59:02 GMT
+![image](https://github.com/udayk01/network_f/assets/52235763/c0ff7964-f97b-4971-8528-12ed6c83bea6)
 
   6- How many bytes of content are being returned to your browser?
 
-Data Bytes- 209 Bytes
-![image](https://github.com/udayk01/network_f/assets/52235763/43e45d40-c310-404c-abdc-29d8cbc50db0)
+Data Bytes- 128 Bytes
+![image](https://github.com/udayk01/network_f/assets/52235763/e90cfc12-2236-4077-a664-bfdf9731898b)
 
   7- By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 
