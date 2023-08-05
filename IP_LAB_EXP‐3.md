@@ -55,7 +55,9 @@ Yes, the information is "Sat, 05 Aug 2023 05:59:02 GMT\r\n"
   11- What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
 
 Status Code- 304
+
 Response Phrase- Not Modified
+
 The server didn't return any  file's contents since the browser loaded it from cache.
 ![image](https://github.com/udayk01/network_f/assets/52235763/08bbe666-e293-46b8-a107-b81e81a38daa)
 
