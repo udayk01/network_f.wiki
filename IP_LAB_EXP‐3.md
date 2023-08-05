@@ -85,6 +85,26 @@ Phrase- OK
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/a8c59920-0831-4f0b-aa27-84ed9a88d70f)
 
+# 4
+
+ 16- What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser? 
+
+Status Code- 401
+
+Phrase- Unauthorized
+
+![image](https://github.com/udayk01/network_f/assets/52235763/b084d62a-709f-4f6e-9d81-d660979334a7)
+
+  17- When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+New Field- Authorization 
+![image](https://github.com/udayk01/network_f/assets/52235763/1e31ab2b-5dc8-4413-aa08-3e33decdcd2e)
+
+
+
+
+
+
 
 
 
