@@ -40,12 +40,28 @@ No, as the content displayed in both the line based header and webpage are simil
   8- Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET? 
 
 NO,
-![image](https://github.com/udayk01/network_f/assets/52235763/34bea476-469d-4281-9fcc-747d54de8682)
+![image](https://github.com/udayk01/network_f/assets/52235763/67a92789-8b7d-47af-aefd-a8b18d240324)
 
   9- Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell? 
 
 Yes, the server returned all the contents, since the content is visible in the Line-Based text data. 
-![image](https://github.com/udayk01/network_f/assets/52235763/3181db83-f707-40ef-94e4-e9be8c5c2d2f)
+![image](https://github.com/udayk01/network_f/assets/52235763/b7b31845-eb48-4cf2-8c23-28f0535b7da8)
+
+  10- Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
+
+Yes, the information is "Sat, 05 Aug 2023 05:59:02 GMT\r\n"
+![image](https://github.com/udayk01/network_f/assets/52235763/e7b75ca0-05a9-4c48-9a65-1fc22c1245bb)
+
+  11- What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+Status Code- 304
+Response Phrase- Not Modified
+The server didn't return any  file's contents since the browser loaded it from cache.
+![image](https://github.com/udayk01/network_f/assets/52235763/08bbe666-e293-46b8-a107-b81e81a38daa)
+
+
+
+
 
 
 
