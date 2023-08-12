@@ -27,7 +27,7 @@ SYN FLAG SET is used to identify the segment as a SYN segment, ie the SYN flag i
 
 [Sequence Number: 0]   [Sequence number (Raw): 883061785]
 
-Acknowledgment Number: 1  Acknowledgement Number (Raw): 232129013
+[Acknowledgment Number: 1]  [Acknowledgement Number (Raw): 232129013]
 
 The value of the Acknowledgement field in the SYNACK segment is determined by gaia.cs.umass.edu by adding 1 to the initial sequence number of SYN segment from the client computer
 
