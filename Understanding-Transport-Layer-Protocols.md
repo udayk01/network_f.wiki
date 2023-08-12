@@ -51,16 +51,39 @@ The SYN flag and Acknowledgement flag in the segment are set to 1 and they indic
 
 ## h:  Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
 
-For checking the retransmission status we check the iRTT Feild since they there is no change in the iRTT feild of any packet so we can say that there no packet retransmission.
+NO, there are no retransmitted segments in the trace file. For checking the retransmission status we check the iRTT Field since they there is no change in the iRTT field of any packet so we can say that there no packet retransmission.
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/12c88251-2311-4475-b837-149a59d44667)
 
 ## i:  What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
 
-![image](https://github.com/udayk01/network_f/assets/52235763/944ee19f-dad3-43b5-b91e-eb44bf2caae8)
-![image](https://github.com/udayk01/network_f/assets/52235763/2f245fa8-2c3d-48a4-88dd-1e375d4fbe3b)
+We can calculate throughput by using the following equation = (Total_bytes_transferred)/time.
 
-We can calculate throughput by using the following equation = totalbytestransferred/time
+First note down the time and ACK of the first file upload, (ie when SEQ=1 ACK=1 and len>0) .
+
+Time (t1):- 19:14:20.596858 
+
+ACK(1):- 1
+
+![image](https://github.com/udayk01/network_f/assets/52235763/a2fee50d-467d-465e-9b46-2d61fbb73741)
+
+Now, note down the time and ACK of the final packet.
+
+Time (t2):- 19:14:26.026211
+
+ACK(2):- 164091 
+
+![image](https://github.com/udayk01/network_f/assets/52235763/a7c4e920-39c8-4a3d-9545-0fb3eaefb9a6)
+
+from above details:-
+
+Total bytes transferred = ACK(2)-ACK(1) = 164091-1 = 164090 bytes
+
+Time = t2-t1 = 19:14:26.026211-19:14:20.596858 = 5.429353 s
+
+Throughput = (Total_bytes_transfered)/time = 16490/5.429353 bytes/s
+
+ie: 30222.75 bytes/s
 
 # 2- UDP
 ## j:  Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields. 
