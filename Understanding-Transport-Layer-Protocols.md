@@ -58,6 +58,8 @@ For checking the retransmission status we check the iRTT Feild since they there 
 ## i:  What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value.
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/944ee19f-dad3-43b5-b91e-eb44bf2caae8)
+![image](https://github.com/udayk01/network_f/assets/52235763/2f245fa8-2c3d-48a4-88dd-1e375d4fbe3b)
+
 
 We can calculate throughput by using the following equation = totalbytestransferred/time
 
