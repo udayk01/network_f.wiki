@@ -1,4 +1,4 @@
-# 1-
+# 1- TCP
 ## a:  What is the IP address and TCP port number used by the client computer (source) that is transferring the file to gaia.cs.umass.edu?
 
 IP: 192.168.1.102
@@ -62,6 +62,51 @@ For checking the retransmission status we check the iRTT Feild since they there 
 
 
 We can calculate throughput by using the following equation = totalbytestransferred/time
+
+# 2- UDP
+## j:  Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields. 
+
+There are 5 fields.
+
+-Source Port
+
+-Destination Port
+
+-Length
+
+-Checksum
+
+![image](https://github.com/udayk01/network_f/assets/52235763/5a7c9f4a-0871-48dc-bf50-a6684521ba8f)
+
+## k:  By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
+
+Source Port: 2 Bytes
+
+![image](https://github.com/udayk01/network_f/assets/52235763/eda9a1d2-2a9d-4224-a04b-2b62bc897fac)
+
+Destination Port: 2 Bytes
+
+![image](https://github.com/udayk01/network_f/assets/52235763/153f4e5f-1e37-45f5-adbe-31c0696cf1fc)
+
+Length: 2 Bytes
+
+![image](https://github.com/udayk01/network_f/assets/52235763/fb10dc07-baa7-4906-96b3-084988d2f2ed)
+
+Checksum: 2 Bytes
+
+![image](https://github.com/udayk01/network_f/assets/52235763/1a81ab1a-1314-402a-a29e-f493ab1b22fb)
+
+## l:  The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+
+
+
+
+
+
+
+
+
+
 
 
 
