@@ -17,7 +17,7 @@ TCP Port No.: 80
 
 ## c:  What is the sequence number of the TCP SYN segment that is used to initiate the TCP connection between the client computer and gaia.cs.umass.edu? What is it in the segment that identifies the segment as a SYN segment?
 
-Sequence Number: 0  Sequence number (Raw): 232129012
+[Sequence Number: 0]  [Sequence number (Raw): 232129012]
 
 SYN FLAG SET is used to identify the segment as a SYN segment, ie the SYN flag is set to 1 and it indicates that this segment is a SYN segment.
 
@@ -25,7 +25,7 @@ SYN FLAG SET is used to identify the segment as a SYN segment, ie the SYN flag i
 
 ## d:  What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu to the client computer in reply to the SYN? What is the value of the Acknowledgement field in the SYNACK segment? How did gaia.cs.umass.edu determine that value? What is it in the segment that identifies the segment as a SYNACK segment?
 
-Sequence Number: 0   Sequence number (Raw): 883061785
+[Sequence Number: 0]   [Sequence number (Raw): 883061785]
 
 Acknowledgment Number: 1  Acknowledgement Number (Raw): 232129013
 
@@ -37,7 +37,7 @@ The SYN flag and Acknowledgement flag in the segment are set to 1 and they indic
 
 ## e:  What is the sequence number of the TCP segment containing the HTTP POST command? Note that in order to find the POST command, you’ll need to dig into the packet content field at the bottom of the Wireshark window, looking for a segment with a “POST” within its DATA field.
 
-Sequence Number: 1  Sequence Number (Raw): 232129013
+[Sequence Number: 1]  [Sequence Number (Raw): 232129013]
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/2445cad7-d7a0-4ae9-ad04-3fec6e862ecd)
 
@@ -60,13 +60,12 @@ For checking the retransmission status we check the iRTT Feild since they there 
 ![image](https://github.com/udayk01/network_f/assets/52235763/944ee19f-dad3-43b5-b91e-eb44bf2caae8)
 ![image](https://github.com/udayk01/network_f/assets/52235763/2f245fa8-2c3d-48a4-88dd-1e375d4fbe3b)
 
-
 We can calculate throughput by using the following equation = totalbytestransferred/time
 
 # 2- UDP
 ## j:  Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields. 
 
-There are 5 fields.
+There are 4 fields.
 
 -Source Port
 
@@ -97,6 +96,32 @@ Checksum: 2 Bytes
 ![image](https://github.com/udayk01/network_f/assets/52235763/1a81ab1a-1314-402a-a29e-f493ab1b22fb)
 
 ## l:  The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+
+The value in the length field is the sum of the 8 header bytes, plus the 51 encapsulated data bytes.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/1ae1827f-bfa8-4ce6-825e-7b149d55445d)
+
+## m:  What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
+
+UDP protocol number-
+
+     -Decimal: 17
+
+     -Hexadecimal: 11
+
+![image](https://github.com/udayk01/network_f/assets/52235763/47e5bf2f-efe4-4205-b1d5-c0851e2d5cab)
+
+## n:  Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet, and conversely the destination port of the UDP packet sent by the host is the same as the source port of the reply packet.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/4f1db4bc-37c5-4138-9b22-6319e95f47eb)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/31bb49ab-13a8-4283-b708-ed0a6bc0eb80)
+
+
+
+
 
 
 
