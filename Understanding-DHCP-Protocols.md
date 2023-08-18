@@ -46,12 +46,15 @@ Request - Transaction ID 0x3e5e0ce3
 
 ACK      - Transaction ID 0x3e5e0ce3
 
+![image](https://github.com/udayk01/network_f/assets/52235763/58989db6-5c0b-44ad-849d-6cf876646811)
+
 Set 2
 
-Request - Transaction ID 0x3a5df7d9
+Request - Transaction ID 0x257e55a3
 
-ACK      - Transaction ID 0x3a5df7d9
+ACK      - Transaction ID 0x257e55a3
 
+![image](https://github.com/udayk01/network_f/assets/52235763/7c45419a-744e-4669-8c08-7e9916b42672)
 
 Transaction ID is the number that keeps track of a domain query and it's corresponding response
 
@@ -64,6 +67,12 @@ The DCHP client and server both use 255.255.255.255 as the destination address. 
 ## g
 
 IP : 192.168.190.138
+
+![image](https://github.com/udayk01/network_f/assets/52235763/c0ee5f34-0133-4ccd-a6b9-c90fa8c2bd6a)
+
+## h
+
+
 
 
 
