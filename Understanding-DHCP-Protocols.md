@@ -108,7 +108,7 @@ The client sends a DHCP Release message to cancel its lease on the IP address gi
 
 ## n
 
-Yes, Arp packets were sent and received during the DHCP packet exchange period.
+Yes, the DHCP server will issue ARP requests. Before offering an IP address to a client, the DHCP server issues an ARP request to ensure that the offered IP address is not taken by another workstation.
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/4782feeb-ef4b-42f7-b160-952ace33f435)
 
