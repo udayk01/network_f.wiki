@@ -20,6 +20,8 @@ DHCP messages are sent over UDP.
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/eadcd44e-e20c-453e-8d82-8f25c7bc407c)
 
+![image](https://github.com/udayk01/network_f/assets/52235763/42eedfda-02d6-493f-a259-6a79a181bd14)
+
 ## c
 
 The link layer address is 00:08:74:4f:36:23
@@ -71,6 +73,22 @@ IP : 192.168.190.138
 ![image](https://github.com/udayk01/network_f/assets/52235763/c0ee5f34-0133-4ccd-a6b9-c90fa8c2bd6a)
 
 ## h
+
+IP: 192.168.1.101
+
+![image](https://github.com/udayk01/network_f/assets/52235763/cb15b611-f4c9-4c1c-96cd-36d2db3c70f6)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/eb2c49cf-f16b-4cea-8f79-ab9f5488c298)
+
+## i
+
+There is no relay agent in both the experiments.
+
+
+## j
+
+The router line indicates to the client what its default gateway should be. The subnet mask line tells the client which subnet mask it should use.
+
 
 
 
