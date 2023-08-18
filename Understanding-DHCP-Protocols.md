@@ -84,11 +84,33 @@ IP: 192.168.1.101
 
 There is no relay agent in both the experiments.
 
+![image](https://github.com/udayk01/network_f/assets/52235763/799a0d26-2817-429e-94a6-5912776a8433)
 
 ## j
 
 The router line indicates to the client what its default gateway should be. The subnet mask line tells the client which subnet mask it should use.
 
+![image](https://github.com/udayk01/network_f/assets/52235763/4373030b-1261-41e5-a74c-4be2488817ad)
+
+## k
+
+The client accepts the IP address given in the oﬀer message within the request message. After being oﬀered the IP address 192.168.1.110 in the oﬀer message, my client sent back a message further requesting that speciﬁc IP address.
+
+## l
+
+The lease time is the amount of time the DHCP server assigns an IP address to a client. During the lease time, the DHCP server will not assign the IP given to the client to another client, unless it is released by the client. Once the lease time has expired, the IP address can be reused by the DHCP server to give to another client. In my experiment, the lease time is 1 day.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/192aff8b-1ec5-459f-a0bf-c8d813da1014)
+
+## m
+
+The client sends a DHCP Release message to cancel its lease on the IP address given to it by the DHCP server. The DHCP server does not send a message back to the client acknowledging the DHCP Release message. If the DHCP Release message from the client is lost, the DHCP server would have to wait until the lease period is over for that IP address until it could reuse it for another client.
+
+## n
+
+Yes, Arp packets were sent and received during the DHCP packet exchange period.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/4782feeb-ef4b-42f7-b160-952ace33f435)
 
 
 
