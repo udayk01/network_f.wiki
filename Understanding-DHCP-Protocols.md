@@ -9,4 +9,66 @@
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/eace8ac9-2693-4657-9416-d7d297c49f1c)
 
+# 2
+## a
+
+DHCP messages are sent over UDP.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/9abcf20f-38e0-4909-923d-d3d400cd626c)
+
+## b
+
+![image](https://github.com/udayk01/network_f/assets/52235763/eadcd44e-e20c-453e-8d82-8f25c7bc407c)
+
+## c
+
+The link layer address is 00:08:74:4f:36:23
+
+![image](https://github.com/udayk01/network_f/assets/52235763/13452f30-4b5d-417f-bc29-d2421ce43228)
+
+## d
+
+ The values which differentiate the Discover message from the Request message are in “Option: (53) DHCP Message Type (Discover)"
+
+![image](https://github.com/udayk01/network_f/assets/52235763/8fb9d005-9c35-4a88-a75d-919a3c42c3fd)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/cc9b492a-aa2a-4699-8047-68c042bc3734)
+
+## e
+
+Set 1
+
+Discover - Transaction ID 0x3e5e0ce3
+
+Offer    - Transaction ID 0x3e5e0ce3
+
+Request - Transaction ID 0x3e5e0ce3
+
+ACK      - Transaction ID 0x3e5e0ce3
+
+Set 2
+
+Request - Transaction ID 0x3a5df7d9
+
+ACK      - Transaction ID 0x3a5df7d9
+
+
+Transaction ID is the number that keeps track of a domain query and it's corresponding response
+
+## f
+
+The DCHP client and server both use 255.255.255.255 as the destination address. The client uses source IP address 0.0.0.0, while the server uses its actual IP address as the source.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/e7f79abd-7134-4e2b-becd-e02eb11ac742)
+
+## g
+
+IP : 192.168.190.138
+
+
+
+
+
+
+
 
