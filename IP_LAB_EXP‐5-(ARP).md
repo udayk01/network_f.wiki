@@ -54,9 +54,7 @@ Type: ARP (0x0806)
 
 ## c- How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
 
-It begins 42 bytes from the beginning of the Ethernet frame
-
-![image](https://github.com/udayk01/network_f/assets/52235763/70d09bd9-e1bd-478e-9e3e-e692d09cfb87)
+It begins 20 bytes from the beginning of the Ethernet frame
 
 ## d- What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
 
@@ -73,6 +71,39 @@ Yes, it contains the IP address of the sender.
 The field “Target MAC address” is set to 00:00:00:00:00:00 to question the machine whose corresponding IP address (192.168.1.1) is being queried.
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/5cd086dc-9583-429f-bbcd-62abd545cc01)
+
+# 4 - Answer the following questions based on the contents of the ARP Reply packets.
+
+## a- How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+
+The ARP opcode field begins 20 bytes from the very beginning of the Ethernet frame.
+
+## b- What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?
+
+![image](https://github.com/udayk01/network_f/assets/52235763/8412d909-f836-4662-be03-1f56795b87c3)
+
+## c- Where in the ARP message does the “answer” to the earlier ARP request appear –the IP address of the machine having the Ethernet address whose corresponding IP address is being queried?
+
+Sender MAC address: LinksysG_da:af:73 (00:06:25:da:af:73)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/084a08a2-250b-49ea-b352-f1386e26f394)
+
+## d- What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP reply message?
+
+Destination: AmbitMic_a9:3d:68 (00:d0:59:a9:3d:68)
+
+Source: LinksysG_da:af:73 (00:06:25:da:af:73)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/9546ae34-7176-4fa9-84b3-b2f2ba57b157)
+
+## e- There is yet another computer on this network, as indicated by packet 6 –another ARP request. Why is there no ARP reply (sent in response to the ARP request in packet 6) in the packet trace?
+
+There is no reply in this trace, because we are not at the machine that sent the request. The ARP request is broadcast, but the ARP reply is sent back directly to the sender’s Ethernet address
+
+
+
+
+
 
 
 
