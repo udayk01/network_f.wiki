@@ -38,6 +38,45 @@ Type: IPv4 (0x0800)
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/03692a87-b2bb-4a6b-8ec4-22c689acda79)
 
+# 3 - Answer the following questions based on the contents of the ARP Request packets.
+
+## a- What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP request message?
+
+Source: AmbitMic_a9:3d:68 (00:d0:59:a9:3d:68), Destination: Broadcast (ff:ff:ff:ff:ff:ff)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/c46c22aa-53cb-48eb-84f0-c4b487a5ac4d)
+
+## b- Give the hexadecimal value for the two-byte Ethernet Frame type field. 
+
+Type: ARP (0x0806)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/4f7dc33e-b432-4df4-b9c2-dc55cdb65d35)
+
+## c- How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+
+It begins 42 bytes from the beginning of the Ethernet frame
+
+![image](https://github.com/udayk01/network_f/assets/52235763/70d09bd9-e1bd-478e-9e3e-e692d09cfb87)
+
+## d- What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP request is made?
+
+![image](https://github.com/udayk01/network_f/assets/52235763/5e85d2ea-9a60-4830-b370-bae300f26d50)
+
+## e- Does the ARP message contain the IP address of the sender?
+
+Yes, it contains the IP address of the sender.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/5af5d904-a91c-4373-8db3-a7967f92a36e)
+
+## f- Where in the ARP request does the “question” appear –the Ethernet address of the machine whose corresponding IP address is being queried? 
+
+The field “Target MAC address” is set to 00:00:00:00:00:00 to question the machine whose corresponding IP address (192.168.1.1) is being queried.
+
+![image](https://github.com/udayk01/network_f/assets/52235763/5cd086dc-9583-429f-bbcd-62abd545cc01)
+
+
+
+
 
 
 
