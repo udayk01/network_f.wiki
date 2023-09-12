@@ -22,6 +22,26 @@
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/542fc01f-1aa4-4729-9ce8-976a4280643b)
 
+### 2)-
+
+![Screenshot 2023-09-12 203256](https://github.com/udayk01/network_f/assets/52235763/07937199-494c-474c-9f0d-091f67a1f34d)
+
+Here, PC0 is blocked from accessing PC2 and Laptop0 that is connected to the router 1.
+
+![Screenshot 2023-09-12 203348](https://github.com/udayk01/network_f/assets/52235763/d68004c0-ef28-4f0d-9d69-c88a081ab893)
+
+As we can see when PC0 is sending a message to PC2 the message sending is failed.
+
+### 3)-
+
+![image](https://github.com/udayk01/network_f/assets/52235763/fe4ad14c-fe4d-473f-9a88-f2899a1aca9c)
+
+Here, telnet configured for router 2 and its accessed  from PC3. Password is set as 1234 for accessing . 
+
+### 4)-
+
+
+
 
 
 
