@@ -40,6 +40,10 @@ Here, telnet configured for router 2 and its accessed  from PC3. Password is set
 
 ### 4)-
 
+![image](https://github.com/udayk01/network_f/assets/52235763/8cec103c-9870-4139-bc6d-175d6fc690b1)
+
+Here, we are blocking 192.168.20.0 from accessing the telnet configured in 192.168.40.1.
+
 
 
 
