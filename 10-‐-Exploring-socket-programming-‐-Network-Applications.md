@@ -251,7 +251,7 @@ client_socket.close()
 
 # Task 4
 
-To implement the concept that show in the figure given below using socket programming and creating a chat room for client1 and client2 where server is the key distributer.
+## To implement the concept that show in the figure given below using socket programming and creating a chat room for client1 and client2 where server is the key distributer.
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/7e45c5e1-0ebf-43c9-a02d-9a43a5167b17)
 
