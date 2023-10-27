@@ -388,4 +388,9 @@ while True:
         message = rsa.encrypt(message.encode(), public_key)
         client_socket.send(message)
 ```
+![image](https://github.com/udayk01/network_f/assets/52235763/ffaa6dbe-5767-4d6c-9e66-0beb0b3191d6)
+
+![image](https://github.com/udayk01/network_f/assets/52235763/c0d1474b-f71f-4887-b290-e6691c5bff9a)
+
+
 
