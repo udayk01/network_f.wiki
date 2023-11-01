@@ -185,7 +185,8 @@ while True:
 ```
 
 ![image](https://github.com/udayk01/network_f/assets/52235763/885cea4a-ccd8-440b-9dd1-3ab232020829)
-
+After running the code again, the ping does not receive a valid ICMP reply, and hence shows 0 received as shown in the below screenshot.
+![image](https://github.com/udayk01/network_f/assets/52235763/cb30a007-8d5a-4829-b273-c7fbe3667897)
 
 
 
