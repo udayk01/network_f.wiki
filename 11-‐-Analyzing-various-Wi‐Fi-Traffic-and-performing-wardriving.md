@@ -16,6 +16,8 @@ d) Wi-Fi with WPA3 –Personal
 
 e) Wi-Fi with WPA2 –Enterprise
 
+![image](https://github.com/udayk01/network_f/assets/52235763/6fbb8102-0893-4690-976a-30eacb7a7e29)
+
 # 2. Analyze the given parameters for each of the traffic files captured.
 
 ## a) Analyze the Wi-Fi header parameters for each of the traffic files captured.
